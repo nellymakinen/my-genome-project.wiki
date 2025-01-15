@@ -14,7 +14,7 @@ annotate_snps_each_chromosome.py was run using Spyder through Anaconda to insert
 ### 3. Annotate SNPs with genes
 main_gene_extraction.py was run, which utilizes functions included in gene_extraction_utils.py using Thonny to add information in the csv-files such as gene name and gene ID for each SNP is the data. The information was retrieved from NCBI. The input to this script are the annotated csv-files from the previous step of this pipeline and the output is a directory which includes all files with further annotations of gene name and id for each chromosome.
 
-### 4. Clean files of non-relevant data
+### 4. Clean files of irrrelevant data
 
 ### 5. Drugs and chemical analysis
 
