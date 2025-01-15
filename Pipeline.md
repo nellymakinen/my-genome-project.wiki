@@ -1,7 +1,7 @@
 ## General setup of my pipeline
 1. Clean downloaded csv-file of SNPs
-2. Annotate SNPs to their function and divide original file into files separated by chromosome
-3. Annotate SNPs to their gene name and ID
+2. Annotate SNPs with variants
+3. Annotate SNPs with genes
 4. Clean files of non-relevant data
 5. Drugs and chemical analysis
 
