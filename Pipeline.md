@@ -4,6 +4,7 @@
 3. Annotate SNPs with genes
 4. Clean files of non-relevant data
 5. Drug and chemical analysis
+6. Map to reference genome
 
 ### 1. Clean downloaded csv-file
 In the first part of the pipeline, clean_csv_snpdata.py was run using Spyder through Anaconda to remove any metadata in the csv-file which is not needed for the downstream analysis. The input file to this script is the raw data in the form of a csv-file downloaded from previous sequencing of my own DNA, resulting in approximately 650 k SNPs derived from SNP genotyping. The output file is a copy of the input file, without any metadata.
@@ -14,9 +15,12 @@ annotate_snps_each_chromosome.py was run using Spyder through Anaconda to insert
 ### 3. Annotate SNPs with genes
 main_gene_extraction.py was run, which utilizes functions included in gene_extraction_utils.py using Thonny to add information in the csv-files such as gene name and gene ID for each SNP is the data. The information was retrieved from NCBI. The input to this script are the annotated csv-files from the previous step of this pipeline and the output is a directory which includes all files with further annotations of gene name and id for each chromosome.
 
-### 4. Clean files of irrrelevant data
+### 4. Clean files of irrelevant data
 
 ### 5. Drug and chemical analysis
+
+### 6. Map to reference genome
+Using Artemis the SNPs were mapped onto the GRCh38.p14 reference genome to visualize my data.
 
 
 
