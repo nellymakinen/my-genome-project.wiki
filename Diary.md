@@ -3,12 +3,13 @@ Downloaded my SNP data.
 Ran clean_csv_snpdata.py and started running annotate_snps_each_chromosome.py. 
 
 ### 28th December 2024
-Tried further annotation using Ensembl but did not retrieve the information I wanted, which are the names of the genes residing in the positions of each SNP. Decided to try with the NCBI database instead. 
+Tried further annotation using Ensembl but did not retrieve the information I wanted, which are the names of the genes residing in the positions of each SNP. 
 
 ### 29th December - 11th January
 Realized I needed to update Spyder in Anaconda to continue due to some issues with one package I wanted to use in the scripts. The updates did not want to run smoothly and took several days. I tried the updates in several different ways until I decided to try and uninstall and reinstall everything from the beginning instead. 
 
 ### 12th January 2025
+Wrote and ran API_connection to see if this was the issue with fetching information from the Ensembl database. Realized the URL resulted in fetching a 404 code instead of the correct information. Finally got the correct information to be downloaded as json but quickly realized that the gene names and ids were not included. Decided to try fetching gene names with the NCBI database instead. 
 Started writing on the main_gene_extraction.py and the gene_extraction_utils.py in Thonny.
 
 ### 15th January 2025
