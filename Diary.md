@@ -11,10 +11,12 @@ Realized I needed to update Spyder in Anaconda to continue due to some issues wi
 ### 12th January 2025
 Wrote and ran API_connection to see if this was the issue with fetching information from the Ensembl database. Realized the URL resulted in fetching a 404 code instead of the correct information. Finally got the correct information to be downloaded as json but quickly realized that the gene names and ids were not included. Decided to try fetching gene names with the NCBI database instead. 
 Started writing on the main_gene_extraction.py and the gene_extraction_utils.py in Thonny.
+Downloaded variant and drug interaction data as well as clinical annotation data for downstream analyses. Downloaded the data and database from Pharmgkb and CTDbase.
 
 ### 15th January 2025
 Started running main_gene_extraction.py and included an NCBI API key which allows for 10 requests per second instead of 3. Did not however include the sleep-function in the script which results in that some gene names and ids are not retrieved correctly. The majority of the requests come through as they should though so I do not believe this impacts the pipeline further down the stream too much. 
 Uninstalled Anaconda to reinstall it later, hopefully this solves my updating issues of the softwares and its packages.
+Downloaded the GRCh38.p14 human reference genome for downstream analyses.
 
 
 
