@@ -1,0 +1,2 @@
+### Welcome to the wiki of my personal project!
+Here I will include documentation in forms of a diary, an explanation of my pipeline as well as interesting results gathered during the process. Since this project is mostly for my own amusement I will not include references to results and conclusions in this repository, only for when describing packages and softwares used. 
