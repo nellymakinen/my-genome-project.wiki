@@ -17,6 +17,7 @@ Downloaded variant and drug interaction data as well as clinical annotation data
 Started running main_gene_extraction.py and included an NCBI API key which allows for 10 requests per second instead of 3. Did not however include the sleep-function in the script which results in that some gene names and ids are not retrieved correctly. The majority of the requests come through as they should though so I do not believe this impacts the pipeline further down the stream too much. 
 Uninstalled Anaconda to reinstall it later, hopefully this solves my updating issues of the softwares and its packages.
 Downloaded the GRCh38.p14 human reference genome for downstream analyses.
+Had to switch over to a non-parallel script for chromosome 1-9 as well as the two Y-chromosomes since I exceeded the API rate limit which led to no results for gene names and ids. Even when I added the sleep-function and used the API key afterwards it did not want to fetch information properly.
 
 
 
