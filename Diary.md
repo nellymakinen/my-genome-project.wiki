@@ -5,7 +5,7 @@ Ran clean_csv_snpdata.py and started running annotate_snps_each_chromosome.py.
 ### 28th December 2024
 Tried further annotation using Ensembl but did not retrieve the information I wanted, which are the names of the genes residing in the positions of each SNP. 
 
-### 29th December - 11th January
+### 29th December 2024 - 11th January 2025
 Realized I needed to update Spyder in Anaconda to continue due to some issues with one package I wanted to use in the scripts. The updates did not want to run smoothly and took several days. I tried the updates in several different ways until I decided to try and uninstall and reinstall everything from the beginning instead. 
 
 ### 12th January 2025
