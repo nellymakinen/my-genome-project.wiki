@@ -1,4 +1,4 @@
-### 22nd December 2024 - Start of the project
+### 22nd December 2024
 Downloaded my SNP data.
 Ran clean_csv_snpdata.py and started running annotate_snps_each_chromosome.py. 
 
