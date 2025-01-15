@@ -3,7 +3,7 @@
 2. Annotate SNPs with variants
 3. Annotate SNPs with genes
 4. Clean files of non-relevant data
-5. Drugs and chemical analysis
+5. Drug and chemical analysis
 
 ### 1. Clean downloaded csv-file
 In the first part of the pipeline, clean_csv_snpdata.py was run using Spyder through Anaconda to remove any metadata in the csv-file which is not needed for the downstream analysis. The input file to this script is the raw data in the form of a csv-file downloaded from previous sequencing of my own DNA, resulting in approximately 650 k SNPs derived from SNP genotyping. The output file is a copy of the input file, without any metadata.
@@ -16,7 +16,7 @@ main_gene_extraction.py was run, which utilizes functions included in gene_extra
 
 ### 4. Clean files of irrrelevant data
 
-### 5. Drugs and chemical analysis
+### 5. Drug and chemical analysis
 
 
 
